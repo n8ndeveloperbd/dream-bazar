@@ -16,6 +16,9 @@ ENV APACHE_DOCUMENT_ROOT=/var/www/html/public \
     APP_ENV=production \
     APP_DEBUG=false \
     LOG_CHANNEL=stderr \
+    SESSION_DRIVER=file \
+    CACHE_STORE=file \
+    QUEUE_CONNECTION=sync \
     COMPOSER_ALLOW_SUPERUSER=1 \
     PORT=8080
 
