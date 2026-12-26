@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "laravel-debugging-expert": {
+      "computedHash": "890848b6e673f8a5f4ad176a711802f5a8db41f7778ccbe513178b885549e1c1",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/devrabiul__laravel-ai-skills/laravel-ai-skills-main",
+      "sourceType": "local"
+    },
+    "laravel-performance-optimization": {
+      "computedHash": "2d0b8e675c78e4bfdcf507d97d2f9b2c36da8c42fb426ab0b2920197b7f9afd1",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/devrabiul__laravel-ai-skills/laravel-ai-skills-main",
+      "sourceType": "local"
+    },
+    "laravel-security": {
+      "computedHash": "1b4ced564ed31034a267a3121ec5dde3045793c3f430b38577bbd88b36a23239",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/ashrafiucse__security-audit-skills",
+      "sourceType": "local"
+    },
+    "laravel-security-auditor": {
+      "computedHash": "4e218515ba27cb338caf6ec7c7462b3936884eb68398949dddaab0967efbfd2c",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/devrabiul__laravel-ai-skills/laravel-ai-skills-main",
+      "sourceType": "local"
+    },
+    "payment-ecommerce-testing": {
+      "computedHash": "0ce4e6671af02f31a2ea4e51817ff668710b1f560372bcb56460f4c2db73e6fb",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/mejbaurbahar__awesome-qa-agent-skills/awesome-qa-agent-skills-main",
+      "sourceType": "local"
+    },
+    "pest-browser-testing": {
+      "computedHash": "4624654e3aa44830e147eefc51f0901988a67e04a4aa802eea0ccda26e6f2112",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/diff-stage__pest-browser-testing/pest-browser-testing-main",
+      "sourceType": "local"
+    },
+    "security-audit": {
+      "computedHash": "df23e2827245d1e3128c698319ab88fbda0837053ba5d91ef08df8e4bb3211f7",
+      "installMode": "copy",
+      "source": "../../.gemini/antigravity/brain/32da46c2-b916-4f59-8091-da115ce47a5f/scratch/skills-src/cloudflare__security-audit-skill/security-audit-skill-main",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,12 @@
+# Example .htaccess ONLY if a shared host forces the domain root to point to the
+# project root instead of /public. Always prefer setting DocumentRoot to /public.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to sensitive files and directories
+    RewriteRule ^(\.env|\.git|artisan|composer\.(json|lock)|package\.json|storage|bootstrap|config|app|database|routes|resources|vendor)(/|$) - [F,L,NC]
+
+    # Route remaining requests through /public
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
